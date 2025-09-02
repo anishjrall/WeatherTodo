@@ -12,7 +12,6 @@ export default function DashboardPage() {
   const handlelogout = () => {
     logout();
     navigate("/login");
-    alert("Login to open dashboard");
   };
 
   const totalTodos = todos.length;
