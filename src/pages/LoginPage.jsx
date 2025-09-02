@@ -1,7 +1,7 @@
 import { useStore } from "../Store";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-
+import { toast } from "react-toastify";
 export default function LoginPage() {
     const navigate = useNavigate();
     const [username, setUsername] = useState("");
@@ -13,7 +13,7 @@ export default function LoginPage() {
     const handleSubmit = (e) => {
         e.preventDefault();
         if (!username || !password) {
-            alert("Enter all the fields");
+            toast.error("Enter all the fields");
             return;
         }
         const ok = login(username, password);
